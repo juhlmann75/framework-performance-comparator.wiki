@@ -11,4 +11,16 @@ permutations being optional (0...n)
 * springboot-webflux-netty-java
 * micronaut-java
 
+## First API test
+
+* Rest API
+* Non-TLS (http)
+* GET /test
+ - return http 200 with body
+
+```json
+{
+  "msg": "hello world"
+}
+```
 
